@@ -1,0 +1,20 @@
+{
+  "name": "electron-anti3d",
+  "version": "1.0.0",
+  "description": "3D 멀미 완화용 오버레이 레이아웃 프로그램",
+  "main": "dist/main/main.js",
+  "scripts": {
+    "dev": "tsc  && npm run copy:static && electron . ",
+    "build": "tsc",
+    "start": "electron .",
+    "copy:static": "copyfiles -u 1 \"renderer/**/*.{html,css,png,jpg}\" dist/renderer"
+  },
+  "author": "you seunghun",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "copyfiles": "^2.4.1",
+    "electron": "^31.0.0",
+    "typescript": "^5.4.0"
+  }
+}
